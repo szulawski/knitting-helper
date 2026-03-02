@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+PyPDF2==3.0.1
+google-genai>=1.65.0
+pydantic>=2.10.0
+requests
+urllib3
+openai>=1.0.0
